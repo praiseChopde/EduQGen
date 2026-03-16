@@ -1,0 +1,15 @@
+Introduction to Neural Networks
+
+A neural network is a computational model inspired by biological neural networks in the brain.
+It consists of layers of interconnected nodes called neurons. Each connection has a weight
+that determines the strength of the signal passed between neurons.
+
+Neural networks learn by adjusting weights through backpropagation. During training, the network
+makes predictions, compares them to correct answers using a loss function, and adjusts weights
+to minimize error. The optimizer such as Adam controls how weights are updated.
+
+Activation functions like ReLU, sigmoid, and tanh introduce non-linearity, allowing networks
+to learn complex patterns. Without non-linearity, a neural network behaves like linear regression.
+
+Regularization techniques like dropout and batch normalization prevent overfitting by randomly
+disabling neurons during training and normalizing activations respectively.

@@ -1,0 +1,30 @@
+[
+  {
+    "question": "How do you know that there have been no problems with this? Why does it matter what type your neuron was trained for or not? I believe they need some kind 'normal' learning curve because we use many different models from other systems which work very well at predicting certain types of information (e., memory).\u00a0I think these kinds \"natural\" data might be useful when an automatic process takes place",
+    "blooms_level": "remember",
+    "blooms_level_number": 1,
+    "quality_score": 0.5,
+    "source_context": "Neural networks learn by adjusting weights through backpropagation. During training, the network\nmakes predictions, compares them to correct answers using a loss function, and adjusts weights\nto minim..."
+  },
+  {
+    "question": "How do you describe it? What kind of thing does this mean for your students or their teachers at school when they're learning new things from different sources (like music)? Do you think that some people have learned something about programming languages/programs more than others before starting with basic knowledge? Will there be any differences among those who start out understanding machine language code based on an online experience rather then just",
+    "blooms_level": "understand",
+    "blooms_level_number": 2,
+    "quality_score": 0.7,
+    "source_context": "Neural networks learn by adjusting weights through backpropagation. During training, the network\nmakes predictions, compares them to correct answers using a loss function, and adjusts weights\nto minim..."
+  },
+  {
+    "question": "Why does this type differ from other types? What about some forms that can be used for learning different kinds of information (e., memory)? Can we make it more difficult for us not only to train our models but also modify their inputs so they will have higher accuracy than others at all times without any trouble with errors or incorrect data transmission methods? Does your computer know what input needs to happen if there",
+    "blooms_level": "apply",
+    "blooms_level_number": 3,
+    "quality_score": 0.7,
+    "source_context": "Neural networks learn by adjusting weights through backpropagation. During training, the network\nmakes predictions, compares them to correct answers using a loss function, and adjusts weights\nto minim..."
+  },
+  {
+    "question": "How does it work? Can there be any other algorithms that can teach you about this topic? Will they help with your research at all times, if not sooner than later (for example) :",
+    "blooms_level": "analyze",
+    "blooms_level_number": 4,
+    "quality_score": 0.5,
+    "source_context": "Introduction to Neural Networks\n\nA neural network is a computational model inspired by biological neural networks in the brain.\nIt consists of layers of interconnected nodes called neurons. Each conne..."
+  }
+]
